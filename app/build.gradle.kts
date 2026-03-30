@@ -10,6 +10,10 @@ android {
         }
     }
 
+    buildFeatures{
+        viewBinding = true
+    }
+
     defaultConfig {
         applicationId = "com.example.class2_appd"
         minSdk = 24
@@ -46,4 +50,5 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     implementation("com.squareup.retrofit2:converter-gson:2.10.0")
     implementation("com.squareup.retrofit2:retrofit:2.10.0")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
 }

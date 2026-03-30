@@ -7,5 +7,5 @@ import retrofit2.Call
 interface DummyAPI {
 
     @GET("/products")
-    fun getData() : Call<Data>
+    suspend fun getData() : Data
 }
